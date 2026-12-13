@@ -1,56 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stick-It</title>
-</head>
-<body style="background-color: rgb(142, 196, 178);">
-    <header>
-        <h1>Stick-It</h1>
-        <img src="logo.jpg" alt="logo" width="40px">
-    </header>
-    <nav>
-        <ul>
-            <li>
-                <a href="#">Features</a>
-            </li>
-            <li>
-                <a href="#">Pricing</a>
-            </li>
-            <li>
-                <a href="#">About</a>
-            </li>
-            <li>
-                <a href="#">Contact</a>
-            </li>
-            <li>
-                <a href="sign-in.html">
-                    <img src="sign-in.svg" alt="sign-in" id="sign-in" width="30px">
-                    <label for="sign-in">Sign-In</label>
-                </a>
-            </li>
-            <li>
-                <a href="sign-up.html">
-                    <img src="sign-up.svg" alt="sign-up" id="sign-up" width="30px">
-                    <label for="sign-up">Sign-Up</label>
-                </a>
-            </li>
-        </ul>
-    </nav>
-    <br><br>
-    <main>
-        <section>
-            <h1 style="color: brown;">Capture every idea, on your Stick-It</h1>
-            <!-- bold; bolder; boldest; lighter; 400 -->
-            <p style="font-weight: bolder;">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Rerum nesciunt qui magni doloribus delectus.</p>
-            <img src="logo.jpg" width="200px">
-        </section>
-        <section></section>
-    </main>
-    <br><br>
-    <footer>
-        <p>&copy; CopyRight Stick-It 2026</p>
-    </footer>
-</body>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Stick-It</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body style="background-color: rgb(142, 196, 178); margin: 0px; font-family: Caveat;">
+        <header>
+            <h1 style="display: inline-block; padding-right: 2%;">Stick-It</h1>
+            <img src="images/logo.jpg" alt="logo" style="width: 40px;">
+        </header>
+        <nav>
+                <ul style="display: flex;
+                        flex-direction: row;
+                        justify-content: space-around;
+                        border: 2px orange solid;
+                        border-radius: 10px;">
+                        <!--   & flex-end & center & space-between space-around -->
+                    <li style="display: flex;">
+                        <a href="#" style="text-decoration: none; color: brown;">Home</a>
+                    </li>
+                    <li style="display: flex;">
+                        <a href="#" style="text-decoration: none;">Features</a>
+                    </li>
+                    <li style="display: flex;">
+                        <a href="#" style="text-decoration: none;">Pricing</a>
+                    </li>
+                    <li style="display: flex;">
+                        <a href="#" style="text-decoration: none;">About</a>
+                    </li>
+                    <li style="display: flex; padding-right: 25%;">
+                        <a href="#" style="text-decoration: none;">Contact</a>
+                    </li>
+                    <li style="display: flex;">
+                        <a href="sign-in.html">
+                            <img src="images/sign-in.svg" alt="sign-in" id="sign-in" style="width: 30px;">
+                        </a>
+                    </li>
+                    <li style="display: flex;">
+                        <a href="sign-up.html">
+                            <img src="images/sign-up.svg" alt="sign-up" id="sign-up" style="width: 30px;">
+                        </a>
+                    </li>
+                </ul>
+                
+        </nav>
+        <main style="margin-top: 2rem;">
+            <section style="border-radius: 10px; background-color: rgb(85, 170, 142); margin: 70px; padding: 35px;">
+                <h1 style="color: brown;">Capture every idea, on your Stick-It</h1>
+                <!-- bold; bolder; boldest; lighter; 400 -->
+                <div style=" display: flex; flex-direction: row; padding-right: 5px;">
+                    <div style="display: flex; flex-direction: column;">
+                        <p style="font-weight: bolder;">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Facere, doloremque? Quia nihil illo porro impedit odio et repellat minus aperiam dicta nesciunt ratione, sapiente fuga facilis pariatur aspernatur repudiandae assumenda.</p>
+                        <p style="font-weight: bolder;">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Facere, doloremque? Quia nihil illo porro impedit odio et repellat minus aperiam dicta nesciunt ratione, sapiente fuga facilis pariatur aspernatur repudiandae assumenda.</p>
+                    </div>
+                    <div style="display: flex; justify-content: flex-end;">
+                        <img src="images/logo.jpg" style="width: 200px; border-radius: 20px; border: 2px gold solid; width: 50%;">
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer style="display: flex;
+        flex-direction: columns;
+        justify-content: center;
+        align-items: stretch;
+        background-color: rgb(129, 154, 87);">
+            <p>© CopyRight Stick-It 2026</p>
+        </footer>
+    </body>
 </html>
