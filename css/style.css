@@ -5,7 +5,7 @@
 }
 
 body {
-    background-color: rgb(142, 196, 178);  
+    background-color: #d8c8b2;
     /* background-image: url(../images/bg.webp); */
     /* background-color: rgb(113, 89, 27); */
     font-family: Caveat;;
@@ -24,7 +24,7 @@ h1.para {
 }
 
 header h1 {
-    display: inline-block; 
+    display: inline-block;
     padding-right: 2%;;
 }
 
@@ -33,7 +33,7 @@ nav {
     justify-content: space-around;
     border: 2px #2c564e solid;
     border-radius: 10px;
-    background-color: #5a8079;
+    background-color: #463b2d;
     margin-top: 24px;
     padding: 5px;
 }
@@ -43,6 +43,7 @@ nav ul {
     justify-content: space-evenly;
     border-radius: 10px;
     width: 50%;
+    color: antiquewhite;
 }
 
 
@@ -72,27 +73,35 @@ main {
 }
 
 .index-text {
-    border-radius: 10px; 
-    background-color: rgb(85, 170, 142); 
-    margin: 70px; 
+    border-radius: 10px;
+    background-color: #a98e6b;
+    margin: 70px;
     padding: 35px;
     font-size: larger;
 }
 
 .index-text > div {
-    display: flex; 
-    flex-direction: row; 
+    display: flex;
+    flex-direction: row;
     padding-right: 5px;
 }
 
 .index-image {
-    width: 40%; 
-    border-radius: 20px; 
-    border: 2px gold solid; 
+    width: 40%;
+    border-radius: 20px;
+    border: 2px gold solid;
 }
 
 a {
     text-decoration: none;
+}
+
+a:hover {
+    color: darkred;
+}
+
+li a {
+    color: antiquewhite;
 }
 
 .prof-button {
@@ -104,23 +113,23 @@ a {
     display: flex;
     justify-content: flex-start;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 15px;
     padding: 20px 10px;
     margin: 20px 0px;
 }
 
 .note-box {
-    padding: 10px; 
-    border: 2px green solid; 
+    padding: 10px;
+    border: 2px rgb(24, 32, 24) solid;
     border-radius: 20px 20px 0px 20px;
     width: 22%;
-    background-color: #5a8079;
+    background-color: rgb(221, 193, 155);
 }
 
 .note-box:hover {
-    background-color: #6baca0;
-    width: 30%;
+    background-color: #d1a567;
     font-size: larger;
+    zoom: 150%;
 }
 
 .note-box > div {
@@ -137,8 +146,8 @@ a {
 }
 
 .note-desc {
-    margin-top: 5px; 
-    margin-bottom: 8px; 
+    margin-top: 5px;
+    margin-bottom: 8px;
     background-position: top right;
     font-family: Arial, Helvetica, sans-serif;
     color: rgb(46, 54, 27);
@@ -150,35 +159,39 @@ a {
 }
 
 .note-date {
-    text-align: left; 
-    font-style: italic; 
-    text-decoration: solid underline #A270F4;
+    text-align: left;
+    font-style: italic;
+    text-decoration: overline underline #844d06;
     margin: 10px 0;
-    color: #fcd826;
-} 
+    color: #524533;
+}
 
 footer {
     text-align: center;
-    background-color: rgb(129, 154, 87);
-    padding: 50px;
+    background-color: #463b2d;
+    padding: 30px;
     margin-top: 64px;
     color: antiquewhite;
 
 }
 
-#footer-p {
-    color: chartreuse;
-}
-
 .button-plus-icon {
     background: none;
-}
-
-.plus-icon {
-    width: 40px;
+    background-color: #251d13;
+    padding: 4px 0px;
+    padding-right: 10px;
 }
 
 .newnote {
     font-family: 'Times New Roman', Times, serif;
-    margin: -10px;
+    font-size: 20px;
+}
+
+.plusnote {
+    font-size: 30px;
+    padding: 15px;
+}
+
+.button-plus-icon:hover{
+    background-color: #8d6e45;
 }
